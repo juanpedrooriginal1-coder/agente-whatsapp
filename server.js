@@ -199,7 +199,7 @@ const servidor = http.createServer(async (req, res) => {
     return res.end('Agente WhatsApp Ademicon no ar. Webhook em /webhook');
   }
 
-  // Verificação do webhook (a Meta chama com hub.challenge)
+  if (req.method === 'GET' && url.pathname === '/privacy') { res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' }); return res.end(`<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Política de Privacidade — André Juan / Ademicon Teresina</title></head><body style="font-family:Arial,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222"><h1>Política de Privacidade</h1><p>Esta página descreve como o atendimento de André Juan, consultor Ademicon em Teresina, trata os dados de quem conversa pelo WhatsApp.</p><h2>Dados coletados</h2><p>Coletamos apenas os dados fornecidos durante a conversa, como nome, número de telefone e as informações compartilhadas para qualificar o atendimento e agendar uma reunião.</p><h2>Uso dos dados</h2><p>Os dados são usados somente para responder às mensagens, entender o objetivo do contato e dar continuidade ao atendimento comercial solicitado.</p><h2>Compartilhamento</h2><p>Não vendemos nem compartilhamos seus dados pessoais com terceiros para fins de marketing.</p><h2>Exclusão dos dados</h2><p>Você pode solicitar a exclusão dos seus dados a qualquer momento pelo Instagram <a href="https://instagram.com/andrejuan01">@andrejuan01</a>.</p></body></html>`); } // Verificação do webhook (a Meta chama com hub.challenge)
   if (req.method === 'GET' && url.pathname === '/webhook') {
     const modo = url.searchParams.get('hub.mode');
     const token = url.searchParams.get('hub.verify_token');
