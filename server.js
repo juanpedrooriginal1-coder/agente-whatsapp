@@ -95,8 +95,8 @@ function responder(estado, mensagem) {
       return {
         estado: { etapa: 'nome' },
         texto:
-          'Olá! Aqui é o atendimento do André Juan, consultor Ademicon em Teresina. ' +
-          'Ele ajuda donos de empresa a planejar expansão e patrimônio sem descapitalizar o caixa. ' +
+          'Oi, me chamo André Juan, consultor de investimentos Ademicon. ' +
+          'Ajudo donos de empresa em Teresina a planejar expansão e patrimônio sem descapitalizar o caixa. ' +
           'Qual o seu nome?',
       };
 
