@@ -1,0 +1,1 @@
+{"description":"Agente de WhatsApp (API oficial Cloud API da Meta) para qualificar prospects de consórcio Ademicon em Teresina e agendar reunião de 20 minutos.","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"agente-whatsapp-ademicon","private":true,"scripts":{"start":"node server.js"},"type":"commonjs","version":"1.0.0"}
